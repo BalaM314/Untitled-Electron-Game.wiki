@@ -7,6 +7,8 @@ There is an option to enable the tutorial. Please don't do that, the tutorial su
 
 You can also disable "debug mode", which draws a grid on the screen. Personally I like it better on.
 
+The rest of the options are self explanatory.
+
 ## In-game
 
 There is no player or build queue currently.
@@ -30,8 +32,20 @@ The controls are simple:
 * Ctrl+Alt+S to save to a file
 * Ctrl+Alt+O to load from a file
 
-### Gameplay
+## Gameplay
 
 The core of the game is automating the production of items: the most complicated one in the game is currently the motor. Items are made by buildings: for example, a Miner mines copper ore from a resource node, a Furnace smelts it into copper ingots, and a Wiremill shapes ingots into copper wire.
 
-wip
+Items are transported around through conveyor belts(their texture is currently an arrow). The way they work is simple: buildings will automatically output to any belts facing away from them, and belts will input items to buildings.
+
+### World generation
+
+The world is procedurally generated. Most of the tiles are grass, with a few stone near resource nodes. As you go farther out, you'll get wave like terrain of stone and grass, with more resource nodes.
+
+Resource nodes are important, because they produce ores, which are the base for all other items. There are three types, making coal, iron, and copper. You can place a miner on these nodes to extract their ore.
+
+### Annoying things you might be confused about
+
+Furnaces can only be placed on stone.
+
+Because buildings only output to conveyor belts facing away from them, when gathering output from a line of buildings you have to place the belts backwards, or they won't curve correctly. This is being worked on.
