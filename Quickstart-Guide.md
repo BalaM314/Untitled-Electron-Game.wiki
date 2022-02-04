@@ -48,4 +48,4 @@ Resource nodes are important, because they produce ores, which are the base for 
 
 Furnaces can only be placed on stone.
 
-Because buildings only output to conveyor belts facing away from them, when gathering output from a line of buildings you have to place the belts backwards, or they won't curve correctly. This is being worked on.
+When building large automation chains, you might find that the buildings(and conveyors) aren't running 100% of the time. This is because of the way conveyors work stalling outputs. To fix this, you can use a chest as a buffer.
