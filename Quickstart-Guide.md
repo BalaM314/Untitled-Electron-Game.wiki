@@ -3,21 +3,23 @@ This is a guide to the controls and other features of Untitled Electron Game, to
 
 ## Settings
 
-There is an option to enable the tutorial. Please don't do that, the tutorial sucks, use this instead until I add a proper one.
+You can rebind things through the Controls menu.
 
-You can also disable "debug mode", which draws a grid on the screen. Personally I like it better on.
+You can enable/disable "debug mode", which draws a grid on the screen. Personally I like it better on.
 
 The rest of the options are self explanatory.
+
+
 
 ## In-game
 
 There is no player or build queue currently.
 
-Mobile devices are not supported, but touch screens are.(You need a keyboard to play the game currently)
+Mobile devices are not supported, but touch screens are.(You need a keyboard to play the game)
 
 ### Controls
 
-Nothing is rebindable yet, but all controls are accessible with a touchpad and keyboard.
+All controls are accessible with a touchpad and keyboard. Keybinds can be changed in the Controls menu.
 
 The controls are simple:
 * W/A/S/D to move
