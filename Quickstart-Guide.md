@@ -29,7 +29,7 @@ The controls are simple:
 * Use the number(and function) keys to select the building you want to place, or click the building on the toolbar.
 * Use arrow keys to change the direction of placed buildings
 * Press ".", ",", and "/" to change the variant of building. (ex. extractor length)
-* To break a building, press 0 and click away. (You're technically placing air.)
+* Use backspace to break buildings
 * Ctrl+S to save locally
 * Ctrl+Alt+S to save to a file
 * Ctrl+Alt+O to load from a file
@@ -47,7 +47,5 @@ The world is procedurally generated. Most of the tiles are grass, with a few sto
 Resource nodes are important, because they produce ores, which are the base for all other items. There are three types, making coal, iron, and copper. You can place a miner on these nodes to extract their ore.
 
 ### Annoying things you might be confused about
-
-Furnaces can only be placed on stone.
 
 When building large automation chains, you might find that the buildings(and conveyors) aren't running 100% of the time. This is because of the way conveyors work stalling outputs. To fix this, you can use a chest as a buffer.
