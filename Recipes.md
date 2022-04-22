@@ -36,9 +36,9 @@ base_steel_ingot -> base_steel_plate 1/2 belts
 
 ### Lathe
 
-base_iron_rod -> base_iron_plate 1/2 belts
+base_iron_ingot -> base_iron_rod 1/2 belts
 
-base_steel_rod -> base_steel_plate 1/2 belts
+base_steel_ingot -> base_steel_rod 1/2 belts
 
 ### Assembler
 
